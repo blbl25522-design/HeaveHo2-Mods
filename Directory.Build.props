@@ -1,0 +1,28 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <!-- Path to your Heave Ho 2 install with BepInEx 6 IL2CPP installed and run once. Override: dotnet build -p:GameDir="D:\Games\Heave Ho 2" -->
+    <GameDir Condition="'$(GameDir)' == ''">C:\Program Files (x86)\Steam\steamapps\common\Heave Ho 2</GameDir>
+    <BIE>$(GameDir)\BepInEx</BIE>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(BIE)\core\BepInEx.Core.dll" Private="false" />
+    <Reference Include="$(BIE)\core\BepInEx.Unity.IL2CPP.dll" Private="false" />
+    <Reference Include="$(BIE)\core\0Harmony.dll" Private="false" />
+    <Reference Include="$(BIE)\core\Il2CppInterop.Runtime.dll" Private="false" />
+    <Reference Include="$(BIE)\interop\Il2Cppmscorlib.dll" Private="false" />
+    <Reference Include="$(BIE)\interop\Assembly-CSharp.dll" Private="false" />
+    <Reference Include="$(BIE)\interop\UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="$(BIE)\interop\UnityEngine.UI.dll" Private="false" />
+    <Reference Include="$(BIE)\interop\UnityEngine.TextRenderingModule.dll" Private="false" />
+    <Reference Include="$(BIE)\interop\UnityEngine.UIModule.dll" Private="false" />
+    <Reference Include="$(BIE)\interop\UnityEngine.Physics2DModule.dll" Private="false" />
+    <Reference Include="$(BIE)\interop\Unity.TextMeshPro.dll" Private="false" />
+    <Reference Include="$(BIE)\interop\Rewired_Core.dll" Private="false" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>HeaveHo2EightPlayers</AssemblyName>
+  </PropertyGroup>
+</Project>
