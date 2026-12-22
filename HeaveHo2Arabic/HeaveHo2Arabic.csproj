@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>HeaveHo2Arabic</AssemblyName>
+    <RootNamespace>HeaveHo2Arabic</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="ar.tsv" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

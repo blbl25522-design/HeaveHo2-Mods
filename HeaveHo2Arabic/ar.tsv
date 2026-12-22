@@ -1,0 +1,582 @@
+# Heave Ho 2 - Arabic translation. Format: Key<TAB>Text. Lines starting with # are ignored.
+# Keep {0}, {1,2:00} placeholders and <color=...> tags as they are.
+Character_Beard	فين
+Character_Biceps	بوتش
+Character_Crab	كراب الزعيم
+Character_Diva	جينيفيف
+Character_Dumb	والي
+Character_EmoTeen	لونا
+Character_Frog	ضفدوع
+Character_Grandma	أوديت
+Character_Grumpy	كليف
+Character_Jelly	جيلي
+Character_Josette	بوبي
+Character_Kawaii	كيكو
+Character_King	لويس
+Character_Monkey	كوكو
+Character_Monster	فرانكي
+Character_Morgan	بابا أوتيس
+Character_Pilot	السائق
+Character_Robot	بزّي
+Character_Skeleton	سكَلّي
+Character_Mummy	مومو
+Character_SkateStory	المتزلج الزجاجي
+Character_CultOfTheLamb	الحمل
+Character_Inscryption	ليشي
+Character_Balatro	جيمبو
+Character_AmongUs	فرد الطاقم
+Character_DaveTheDiver	ديف
+Character_AngerFoot	القدم الغاضبة
+Character_EnterTheGungeon	الرصاصة
+Character_SlayTheSpire	المدرّع
+Character_Henry	هنري
+Character_HotlineMiami	جاكيت
+Character_Tinykin	ميلو
+Character_Josette_Description	متحمسة جدًا جدًا للمغامرة! ياااااااي!
+Character_Biceps_Description	فخور جدًا بعضلات كتفه. والشعور متبادل.
+Character_Monster_Description	عينها لا ترمش أبدًا، وهذا يوتّر الجميع.
+Character_Robot_Description	ذكاء اصطناعي جبّار في جسم بلاستيكي صغير.
+Character_Beard_Description	انظر لهذه اللحية الناعمة كالحرير! ألا تريد أن تأخذ قيلولة فيها؟
+Character_Skeleton_Description	يكره أن يقال له إنه ميت... لكنه ميت.
+Character_Crab_Description	يحب غمس الروبيان في المايونيز!
+Character_Frog_Description	تقسم أنها ليست سامّة، لكن الأفضل ألا تلعقها، احتياطًا.
+Character_Pilot_Description	يخبر الجميع أنه في فريق مرموق، لكننا كلنا نعرف أنه لا يملك حتى رخصة.
+Character_Monkey_Description	رجاءً لا تطعموا كوكو. لا تريدون أن يصيبه مغص!
+Character_Mummy_Description	الآن عرفنا لماذا نفد ورق الحمّام.
+Character_SkateStory_Description	أضاع لوح التزلج، لكنه احتفظ بالوشاح.
+Character_CultOfTheLamb_Description	لطيف جدًا لدرجة أنه قد يؤسس طائفة.
+Character_Inscryption_Description	عادةً لا يخرج من كوخه، لكنه يستثني هذه المرة.
+Character_AngerFoot_Description	قلنا له ممنوع الركل هنا، لكنه لم يسمع.
+Character_DaveTheDiver_Description	قليل من الوقت خارج الماء سيفيده!
+Character_EnterTheGungeon_Description	ملقّم وجاهز، خارج للتو من الزنزانة.
+Character_SlayTheSpire_Description	حان وقت الإجازة بعد أن قضى حياته يتسلق برجًا جهنميًا.
+Character_AmongUs_Description	جدير بالثقة تمامًا، صح؟
+Character_Balatro_Description	ما رأيك بجولة ورق صغيرة؟
+Character_HotlineMiami_Description	"... نعم؟ آسف، الرقم خطأ!"
+Character_Tinykin_Description	أصغر الأبطال جاهز للشهرة!
+Character_Henry_Description	AUDENTES FORTUNA IUVAT!
+Fart_Base	ضرطة عادية
+Fart_Heart	ضرطة الحب
+Fart_Manga	ضرطة المعلّم
+Fart_Pixel	ضرطة كلاسيكية
+Fart_Bubble	ضرطة الفقاعات
+Fart_Shitty	ضرطة ملوّنة
+Fart_Music	ضرطة الجاز
+Fart_Fiesta	ضرطة الحفلة
+Fart_Flower	ضرطة طبيعية
+Fart_Manga_Description	أطلق طاقة الأنمي الكامنة فيك.
+Fart_Heart_Description	العالم يحتاج دائمًا لمزيد من الحب... والضراط.
+Fart_Flower_Description	"الرياح العاتية تهزّ براعم الربيع الرقيقة."
+Fart_Pixel_Description	رائحتها مثل صالة الألعاب القديمة.
+Fart_Bubble_Description	مثل وقت الاستحمام.
+Fart_Shitty_Description	فن الضراط الحديث.
+Fart_Music_Description	"الجاز لم يمت. رائحته غريبة فقط."
+Fart_Fiesta_Description	حان وقت الحفلة!
+Toy_NoToy	بدون أداة
+Toy_FartAgain	ضرطة مزدوجة
+Toy_FastBaby	بخّاخ التوربو
+Toy_FreezeYourself	أنا صخرة
+Toy_Grapnel_SmallRope	حبل
+Toy_LongArms	بخّاخ الأذرع
+Toy_Umbrella	المظلّة الطائرة
+Toy_PaintSpray	بخّاخ الرسم
+Toy_Photo	كاميرا
+Toy_FartAgain_Description	<color=#fb5656>الضرطة المزدوجة</color> تكرّر آخر ضرطة أطلقتها. هل تصدّق أنهم عانوا ليجدوا تمويلًا لهذا؟
+Toy_FartAgain_DescriptionFunny	ما الأفضل من ضرطة واحدة؟ ضرطتان!
+Toy_FastBaby_Description	صوّب <color=#fb5656>بخّاخ التوربو</color> على رفاقك وأطلق لتمنحهم دفعة. استخدمه بحذر، قد يسبب الإدمان.
+Toy_FastBaby_DescriptionFunny	لحظة، هل هذا قانوني أصلًا؟
+Toy_LongArms_Description	صوّب <color=#fb5656>بخّاخ الأذرع</color> على رفاقك وأطلق لتحوّلهم. يحفظ بعيدًا عن متناول الأطفال.
+Toy_LongArms_DescriptionFunny	رشّ أصدقاءك وانطلق في الحركة!
+Toy_Grapnel_SmallRope_Description	صوّب <color=#fb5656>الحبل</color> على رفيق وأطلق لتربطا نفسيكما معًا. الأفضل أن تستأذن أولًا!
+Toy_Grapnel_SmallRope_DescriptionFunny	لنصنع روابط لا تنقطع!
+Toy_FreezeYourself_Description	<color=#fb5656>أنا صخرة</color> تجعلك صلبًا كالحجر ليعتمد عليك الآخرون.
+Toy_FreezeYourself_DescriptionFunny	هذا التمثال الغامض للإله <color=#fb5656>أنا صخرة</color> وُجد في أعماق أطلال الإنكا.
+Toy_Photo_Description	حان وقت ملء ألبومك! كل الصور التي تحتاج التقاطها بـ<color=#fb5656>الكاميرا</color> موجودة في <color=#fb5656>قائمة "التحديات"</color>.
+Toy_Photo_DescriptionFunny	ابتسم واتخذ وضعية التصوير!
+Toy_PaintSpray_Description	استخدم <color=#fb5656>بخّاخ الرسم</color> للرسم على <color=#fb5656>لوحة الجرافيتي</color> وأنجز <color=#fb5656>تحديًا</color>!
+Toy_PaintSpray_DescriptionFunny	لن تستخدمه في شيء مخالف للقانون، صح؟
+Toy_Umbrella_Description	افتح <color=#fb5656>مظلّتك الطائرة</color> الجميلة لتحلّق برشاقة في الهواء. لكن انتبه، ليس الجميع معجبًا بها.
+Toy_Umbrella_DescriptionFunny	الطيران في الهواء هو المهمة الحقيقية لأي مظلّة.
+Trophy_Painting	لوحة جرافيتي {0}
+Trophy_Description_Painting	ارسم على اللوحة
+Trophy_Photo_AllChief	صورة تذكارية {0}
+Trophy_Description_Photo_AllChief	التقط صورة لأصدقائك مع الطبّاخ
+Trophy_Photo_AllBaby	صورة تذكارية {0}
+Trophy_Description_Photo_AllBaby	التقط صورة لأصدقائك مع حيوان صغير
+Trophy_Photo_AllJelly	صورة تذكارية {0}
+Trophy_Description_Photo_AllJelly	التقط صورة لأصدقائك مع كائن فضائي
+Trophy_Photo_All_Monkey	صورة تذكارية {0}
+Trophy_Description_Photo_All_Monkey	التقط صورة لأصدقائك مع قرد
+Trophy_Photo_All_King_InThrone	صورة تذكارية {0}
+Trophy_Description_Photo_All_King_InThrone	التقط صورة لأصدقائك مع الملك على عرشه
+Trophy_Photo_All_Love	صورة تذكارية {0}
+Trophy_Description_Photo_All_Love	التقط صورة لأصدقائك وهم يعبّرون عن حبهم
+Trophy_Photo_All_Fart	صورة تذكارية {0}
+Trophy_Description_Photo_All_Fart	التقط صورة لأصدقائك وهم يشحنون ضرطة قوية
+Trophy_Photo_All_InMixer	صورة تذكارية {0}
+Trophy_Description_Photo_All_InMixer	التقط صورة لأصدقائك داخل الخلّاط
+Trophy_Photo_All_InDrawer	صورة تذكارية {0}
+Trophy_Description_Photo_All_InDrawer	التقط صورة لأصدقائك داخل الأدراج
+Trophy_Photo_All_InHotdog	صورة تذكارية {0}
+Trophy_Description_Photo_All_InHotdog	التقط صورة لأصدقائك داخل هوت دوغ
+Trophy_Photo_All_InMaze	صورة تذكارية {0}
+Trophy_Description_Photo_All_InMaze	التقط صورة لأصدقائك داخل المتاهة
+Trophy_Photo_All_InCatapult	صورة تذكارية {0}
+Trophy_Description_Photo_All_InCatapult	التقط صورة لأصدقائك داخل المنجنيق
+Trophy_Photo_All_Holding_FlyingRelic	صورة تذكارية {0}
+Trophy_Description_Photo_All_Holding_FlyingRelic	التقط صورة لأصدقائك يحملون الأثر الطائر
+Trophy_Photo_All_Holding_BlastingRelic	صورة تذكارية {0}
+Trophy_Description_Photo_All_Holding_BlastingRelic	التقط صورة لأصدقائك يحملون الأثر المتفجّر
+Trophy_Photo_All_Holding_DroneHandle	صورة تذكارية {0}
+Trophy_Description_Photo_All_Holding_DroneHandle	التقط صورة لصديق يقود طائرة الإنقاذ
+Trophy_Photo_All_Holding_Drone	صورة تذكارية {0}
+Trophy_Description_Photo_All_Holding_Drone	التقط صورة لأصدقائك واقفين مع طائرة الإنقاذ
+Trophy_Photo_All_Holding_Excalibur	صورة تذكارية {0}
+Trophy_Description_Photo_All_Holding_Excalibur	التقط صورة لأصدقائك يحملون إكسكاليبر
+Trophy_Photo_All_Holding_Key	صورة تذكارية {0}
+Trophy_Description_Photo_All_Holding_Key	التقط صورة لأصدقائك يحملون مفتاحًا
+Trophy_Photo_Toy_Umbrella	صورة تذكارية {0}
+Trophy_Description_Photo_Toy_Umbrella	التقط صورة لصديق يستخدم المظلّة الطائرة
+Trophy_Photo_Toy_Smallrope	صورة تذكارية {0}
+Trophy_Description_Photo_Toy_Smallrope	التقط صورة لأصدقائك مربوطين معًا
+Trophy_Photo_Toy_Frozen	صورة تذكارية {0}
+Trophy_Description_Photo_Toy_Frozen	التقط صورة لصديق متحجّر
+Trophy_Photo_Toy_Snowball	صورة تذكارية {0}
+Trophy_Description_Photo_Toy_Snowball	التقط صورة لمعركة كرات ثلج
+Trophy_Photo_Toy_Charactermodified	صورة تذكارية {0}
+Trophy_Description_Photo_Toy_Charactermodified	التقط صورة لصديق تغيّر شكله
+Trophy_Photo_Toy_Characterhasarrow	صورة تذكارية {0}
+Trophy_Description_Photo_Toy_Characterhasarrow	التقط صورة لصديق أصابه سهم
+Trophy_Photo_All_insauce	صورة تذكارية {0}
+Trophy_Description_Photo_All_insauce	التقط صورة لأصدقائك مغطّين بالصلصة
+Trophy_Photo_Playerjuice	صورة تذكارية {0}
+Trophy_Description_Photo_Playerjuice	التقط صورة لكوب مليء بعصير صديق
+Trophy_Photo_All_Falling	صورة تذكارية {0}
+Trophy_Description_Photo_All_Falling	التقط صورة لأصدقائك وهم يسقطون في الفراغ
+Trophy_Photo_Eatenbyfishes	صورة تذكارية {0}
+Trophy_Description_Photo_Eatenbyfishes	التقط صورة لصديق يلتهمه سرب سمك
+Trophy_Photo_Death_Electric	صورة تذكارية {0}
+Trophy_Description_Photo_Death_Electric	التقط صورة لصديق مصعوق
+Trophy_Photo_Death_Burn	صورة تذكارية {0}
+Trophy_Description_Photo_Death_Burn	التقط صورة لصديق محمّص
+Trophy_Photo_Death_Acid	صورة تذكارية {0}
+Trophy_Description_Photo_Death_Acid	التقط صورة لصديق يأخذ حمّامًا قاتلًا
+Trophy_HiddenHandle	اليد الغامضة {5}
+Trophy_Description_HiddenHandle	أمسك اليد الغامضة
+Trophy_Silhouette	الظلّ {5}
+Trophy_Description_Silhouette	ادخل في الظلّ المخفي
+Trophy_BaseRelic	أثر {5}
+Trophy_Description_BaseRelic	أوصل الأثر إلى نهاية المرحلة
+Trophy_FlyingRelic	أثر طائر {5}
+Trophy_Description_FlyingRelic	أوصل الأثر الطائر إلى نهاية المرحلة
+Trophy_BlastingRelic	أثر متفجّر {5}
+Trophy_Description_BlastingRelic	أوصل الأثر المتفجّر إلى نهاية المرحلة
+Trophy_MiniRelic	أثر صغير {5}
+Trophy_Description_MiniRelic	أوصل الأثر الصغير إلى نهاية المرحلة
+Trophy_BabySave_Panda	صغير الباندا
+Trophy_Description_BabySave_Panda	أوصل صغير الباندا إلى نهاية المرحلة
+Trophy_BabySave_Frog	صغير الضفدع
+Trophy_Description_BabySave_Frog	أوصل صغير الضفدع إلى نهاية المرحلة
+Trophy_BabySave_GingerPanda	صغير الباندا الحمراء
+Trophy_Description_BabySave_GingerPanda	أوصل صغير الباندا الحمراء إلى نهاية المرحلة
+Trophy_BabySave_Monkey	صغير القرد
+Trophy_Description_BabySave_Monkey	أوصل صغير القرد إلى نهاية المرحلة
+Trophy_BabySave_Lemur	صغير الليمور
+Trophy_Description_BabySave_Lemur	أوصل صغير الليمور إلى نهاية المرحلة
+Trophy_BabySave_Koala	صغير الكوالا
+Trophy_Description_BabySave_Koala	أوصل صغير الكوالا إلى نهاية المرحلة
+Trophy_HappyKing	التتويج {5}
+Trophy_Description_HappyKing	أوصل الملك وتاجه إلى نهاية المرحلة
+Trophy_PushButton	الزر الكبير {5}
+Trophy_Description_PushButton	اضغط الزر الكبير
+Trophy_TimerLevel	تحدّي الوقت {2}
+Trophy_Description_TimerLevel	أنهِ المرحلة {2} في أقل من {3}'{4,2:00}"
+Trophy_HappyChef_01	وصفة سرية 1
+Trophy_Description_HappyChef_01	أكمل وصفة "مغطّى!"
+Trophy_HappyChef_02	وصفة سرية 2
+Trophy_Description_HappyChef_02	أكمل وصفة "هوت دوغ مقلوب"
+Trophy_HappyChef_03	وصفة سرية 3
+Trophy_Description_HappyChef_03	أكمل وصفة "ساندويتش نباتي"
+Trophy_HappyChef_04	وصفة سرية 4
+Trophy_Description_HappyChef_04	أكمل وصفة "عصير الأصدقاء!"
+Trophy_HappyChef_05	وصفة سرية 5
+Trophy_Description_HappyChef_05	أكمل وصفة "بيضة هيف هو"
+Trophy_HappyChef_06	وصفة سرية 6
+Trophy_Description_HappyChef_06	أكمل وصفة "ساشيمي بثلاث طرق"
+Trophy_HappyChef_07	وصفة سرية 7
+Trophy_Description_HappyChef_07	أكمل وصفة "ستيك بثلاثة عصائر لحم"
+Menu_Transition_Tutorial_Buoy	نجدة، نجدة! اقفز على عصا التحكم لتقود <color=#fb5656>طائرة الإنقاذ</color>!
+Menu_Transition_Tutorial_Chain	لا شيء مثل <color=#fb5656>العمل الجماعي</color> لتجاوز العقبات.
+Menu_Transition_Tutorial_FartUngrab	الجميع يعرف أن <color=#fb5656>ضرطة</color> قوية ستجبر الناس على تركك في حالك.
+Menu_Transition_Tutorial_FartCharge	كلما شحنت ضرطتك <color=#fb5656>أطول</color>، كانت <color=#fb5656>أقوى</color>!
+Menu_Transition_Tutorial_FartBoost	سرّ <color=#fb5656>القفزة المزدوجة</color>؟ <color=#fb5656>ضرطة</color> في التوقيت المناسب.
+Menu_Transition_Tutorial_Ramp	صعبة جدًا؟ لا تقلق: <color=#fb5656>القطّ السحري</color> سيساعدك!
+Menu_Transition_Tutorial_Title	نصائح
+Menu_Transition_Tutorial_Baby	من يفعل شيئًا كهذا؟ أنقذ <color=#fb5656>الحيوانات الصغيرة</color> وأوصلها سالمة إلى العلم لتنجز <color=#fb5656>تحديًا</color>.
+Menu_Transition_Tutorial_HiddenHandle	<color=#fb5656>الأيدي الغامضة</color> تنتظر مصافحتك. فعّلها لتنجز <color=#fb5656>تحديًا</color>.
+Menu_Transition_Tutorial_HiddenButton	إن وجدت هذه <color=#fb5656>الأزرار الكبيرة</color> المخفية، اضغطها لتنجز <color=#fb5656>تحديًا</color>.
+Menu_Transition_Tutorial_Relic	هذه <color=#fb5656>الآثار</color> الثمينة لا مكان لها في البرّية. أوصلها إلى العلم لتنجز <color=#fb5656>تحديًا</color>.
+Menu_Transition_Tutorial_Silhouette	هذه <color=#fb5656>الظلال المخفية</color> لغز حقيقي. قلّد وضعيتها لتنجز <color=#fb5656>تحديًا</color>.
+Menu_Transition_Tutorial_Timer	لا يمكنك كسر رقم قياسي بدون <color=#fb5656>مؤقّت</color>! فعّله من قائمة "الإعدادات". مفيد لإنجاز بعض <color=#fb5656>التحديات</color>.
+Menu_Transition_Online_Emotes	لا تكتم مشاعرك. <color=#fb5656>التواصل</color> هو المفتاح!
+Menu_Transition_Online_Arrow	كما يقولون: "<color=#fb5656>سهم</color> كبير يغني عن ألف كلمة".
+Menu_Transition_Versus_Sticky	لا شيء مثل <color=#fb5656>ضرطة</color> لطرد هذه الطفيليات!
+Menu_Transition_Versus_FreezeGun	<color=#fb5656>الضراط</color> طريقة رائعة للخروج من موقف متحجّر.
+Menu_Transition_Versus_GrapnelGun	هذا <color=#fb5656>الخطّاف</color> غشّ صريح.
+Menu_Transition_Versus_Monkeys	<color=#fb5656>القرود الحكّام</color> ستتدخل إن لم تستطيعوا تحديد الفائز. نعم، <color=#fb5656>قرود حكّام</color>.
+Menu_Transition_Versus_InvertPlayers	بهذا <color=#fb5656>الريموت</color> البسيط، سيعرف الناس أخيرًا معنى أن يكونوا مكانك.
+Menu_Transition_Versus_CrateBox	<color=#fb5656>صندوق العجائب</color> الأسطوري فيه كل ما تحتاجه لقلب الموازين. حاول أن تمسكه قبل الجميع!
+Menu_Transition_Versus_Jetpack	البس <color=#fb5656>حقيبة الطيران</color>، لكن حافظ على هدوئك لتتجنب الكارثة.
+Menu_Transition_Versus_Countdown	سيبدأ <color=#fb5656>عدّ تنازلي</color> إن لم يفز أحد. عند انتهائه يكون تعادلًا، وهذا سيئ، فحاولوا الفوز، اتفقنا؟
+Menu_Transition_Versus_Title	القواعد
+Menu_Transition_Versus_TitleDescription	في بداية كل مرحلة تظهر واحدة من ثلاث أيقونات.
+Menu_Transition_Versus_Rule1Title	سباق
+Menu_Transition_Versus_Rule1Description	اوصل إلى خط النهاية قبل الآخرين!
+Menu_Transition_Versus_Rule2Title	المقبض
+Menu_Transition_Versus_Rule2Description	أمسك المقبض قبل الآخرين!
+Menu_Transition_Versus_Rule3Title	البقاء
+Menu_Transition_Versus_Rule3Description	ابقَ حيًّا أطول من الآخرين!
+Tuto_Coop_Joystick_Description0	أمسك عصا التحكم لتقود <color=#fb5656>طائرة الإنقاذ</color> وأنقذ الآخرين!
+Tuto_Coop_Joystick_Description1	أمسك <color=#fb5656>طائرة الإنقاذ</color> التي أُرسلت لإنقاذك!
+Tuto_Coop_Chain_Description	لتصل إلى المنصة، كوّنوا <color=#fb5656>سلسلة</color> بإمساك أيدي بعضكم.
+Tuto_Coop_Input_Arms	<color=#fb5656>حرّك</color> ذراعيك
+Tuto_Coop_Input_Grab	<color=#fb5656>أمسك</color>
+Tuto_Coop_Fart1_Description0	أطلق <color=#fb5656>ضرطة</color> لتدفع الأشياء حولك. كلما شحنتها أطول، كانت أقوى!
+Tuto_Coop_Fart2_Description0	ضرطة جيدة تمنحك دفعة! جرّب الطريق المختصر على اليسار!
+Tuto_Versus_Rule_Race_Title	تحدّي السباق
+Tuto_Versus_Rule_Race_Description	أول فريق ينجح في البقاء <color=#fb5656>داخل الوعاء حتى الصافرة</color> يفوز بالتحدي
+Tuto_Versus_Rule_Handle_Title	تحدّي المقبض
+Tuto_Versus_Rule_Handle_Description	أول فريق <color=#fb5656>يمسك المقبض</color> يفوز بالتحدي
+Tuto_Versus_Rule_Survive_Title	تحدّي البقاء
+Tuto_Versus_Rule_Survive_Description	آخر فريق <color=#fb5656>يبقى حيًّا</color> يفوز بالتحدي
+Tuto_Versus_Jetpack_Description0	استخدم <color=#fb5656>حقيبة الطيران</color> لتصل إلى الوعاء
+Tuto_Versus_Objects_Description0	استخدم <color=#fb5656>الأدوات</color> لإزعاج خصومك
+Tuto_Versus_Welcome_Title	مقدمة طور المواجهة
+Tuto_Versus_Welcome_Description	الجميع إلى الوعاء! لنتعلم أساسيات طور <color=#fb5656>المواجهة</color>
+Tuto_Versus_Fart_Description0	أطلق <color=#fb5656>ضرطة</color> لتدفع خصومك. كلما شحنتها أطول، كانت أقوى!
+Menu_Back	رجوع
+Menu_Button_Display	إظهار
+Menu_Button_Hide	إخفاء
+Menu_Cancel	إلغاء
+Menu_CharacterSelection_Cancel	إلغاء
+Menu_CharacterSelection_Costume	الزيّ
+Menu_CharacterSelection_Fart	الضرطة
+Menu_CharacterSelection_Gloves	القفازات
+Menu_CharacterSelection_Remap_Custom01	التحكم - مخصص 1
+Menu_CharacterSelection_Remap_Custom02	التحكم - مخصص 2
+Menu_CharacterSelection_Remap_Custom03	التحكم - مخصص 3
+Menu_CharacterSelection_Remap_Custom04	التحكم - مخصص 4
+Menu_CharacterSelection_Remap_Default	التحكم - افتراضي
+Menu_CharacterSelection_Team	الفريق
+Menu_CharacterSelection_Title	اختر شخصيتك!
+Menu_Confirm	تأكيد
+Menu_EndRun_NewRecord	رقم قياسي جديد!
+Menu_EndRun_TItle	فوز!
+Menu_Hold_Continue	اضغط مطولًا للمتابعة
+Menu_Leave	خروج
+Menu_LevelSelection_Title	اختر مرحلة!
+Menu_Main_Coop	تعاوني
+Menu_Main_Coop_Text	اوصلوا إلى العلم معًا
+Menu_Main_Credits	الشكر والتقدير
+Menu_Main_LocalOnly	لعب محلي
+Menu_Main_Online	أونلاين
+Menu_Main_Online_ButtonFriends	أونلاين (خاص)
+Menu_Main_Online_ButtonLocal	لعب محلي
+Menu_Main_Online_ButtonWorld	أونلاين (عام)
+Menu_Main_Online_ChoseType	كيف تريد أن تلعب؟
+Menu_Main_Online_Friends	أونلاين (خاص)
+Menu_Main_Online_GetCode	أدخل رمز الدعوة
+Menu_Main_Online_Host	استضافة
+Menu_Main_Online_Host_Desc	دعوة
+Menu_Main_Online_HostOrJoin	استضف أو انضم
+Menu_Main_Online_Join	انضمام
+Menu_Main_Online_Join_Desc	انضم إلى لعبة
+Menu_Main_Online_SendCode	شارك رمز الدعوة هذا:
+Menu_Main_Online_ShuffleLobby	الردهة
+Menu_Main_Online_Text	العب مع أشخاص من حول العالم
+Menu_Main_Online_World	أونلاين (عام)
+Menu_Main_Options	الإعدادات
+Menu_Main_Options_Text	الإعدادات
+Menu_Main_Solo	فردي
+Menu_Main_Solo_Text	العب على راحتك
+Menu_Main_StartMode	اختر طور اللعب
+Menu_Main_Trophies	التحديات
+Menu_Main_Trophies_Text	معرض التحديات
+Menu_Main_Tutorial	الشرح
+Menu_Main_Versus	مواجهة
+Menu_Main_Versus_Text	كن أول من يصل إلى العلم
+Menu_Main_Tutorial_Coop	تعلّم طريقة اللعب
+Menu_Main_Tutorial_Versus	اكتشف طور المواجهة
+Menu_TutorialSelection_Title	اختر درسًا!
+Menu_Main_Worlds_Highscore	أعلى نتيجة:
+Menu_Main_Worlds_Rank	الترتيب:
+Menu_Minigame_Start	ابدأ
+Menu_Options_Accessibility	إمكانية الوصول
+Menu_Options_Accessibility_BlackAndWhite	أبيض وأسود
+Menu_Options_Accessibility_ColorFilter	فلتر الألوان
+Menu_Options_Accessibility_ColorFilter_Deuteranopia	عمى الأخضر
+Menu_Options_Accessibility_ColorFilter_Pronatopia	عمى الأحمر
+Menu_Options_Accessibility_ColorFilter_Tritanopia	عمى الأزرق
+Menu_Options_Accessibility_Contrast	التباين
+Menu_Options_Accessibility_FiltersIntensity	الشدّة
+Menu_Options_AngryEmote	تعبير غاضب
+Menu_Options_Borderless	بلا حدود
+Menu_Options_Charge	شحن
+Menu_Options_Controls	التحكم
+Menu_Options_DisplayMode	وضع العرض
+Menu_Options_Emote	التعابير
+Menu_Options_Erase	مسح
+Menu_Options_Fart	الضرطة
+Menu_Options_Fullscreen	ملء الشاشة
+Menu_Options_GamepadMode	وضع اليد
+Menu_Options_HappyEmote	تعبير سعيد
+Menu_Options_Join	انضمام
+Menu_Options_KeyboardOnly	لوحة المفاتيح فقط
+Menu_Options_Languages	اللغات
+Menu_Options_LeftGrab	إمساك يسار
+Menu_Options_Monitor	الشاشة
+Menu_Options_MoveDown	أسفل
+Menu_Options_MoveLeft	يسار
+Menu_Options_MoveRight	يمين
+Menu_Options_MoveUp	أعلى
+Menu_Options_Music	الموسيقى
+Menu_Options_None	لا شيء
+Menu_Options_Off	إيقاف
+Menu_Options_On	تشغيل
+Menu_Options_Player	اللاعب
+Menu_Options_Player1	اللاعب 1
+Menu_Options_Player2	اللاعب 2
+Menu_Options_Player3	اللاعب 3
+Menu_Options_Player4	اللاعب 4
+Menu_Options_Point	الأداة
+Menu_Options_PressKeyToMap	اضغط زرًا لتعيينه
+Menu_Options_ResetDefault	استعادة الافتراضي
+Menu_Options_ResetProgression	مسح كل التقدم
+Menu_Options_Resolution	الدقة
+Menu_Options_RightGrab	إمساك يمين
+Menu_Options_Settings_PC_Edit	تعديل
+Menu_Options_Settings_PC_Inputs	التحكم
+Menu_Options_Settings_PC_Rules	العناصر التفاعلية
+Menu_Options_Settings_PC_Vsync	المزامنة الرأسية
+Menu_Options_SFX	المؤثرات الصوتية
+Menu_Options_ShowTime	إظهار المؤقّت
+Menu_Options_Voices	الأصوات
+Menu_Pause_RestartLevel	إعادة المرحلة
+Menu_Pause_RestartRun	إعادة المسار
+Menu_Pause_Resume	استئناف
+Menu_Pause_Title	قائمة الإيقاف
+Menu_Score_End	تهانينا!
+Menu_Score_GoBackMainMenu	العودة للقائمة الرئيسية
+Menu_Score_GoToNextWorld	ابدأ المسار التالي
+Menu_Score_Nb_Player_Dead	عدد مرات الموت في هذه اللعبة:
+Menu_Score_NobodyDied_1	واو!!!
+Menu_Score_NobodyDied_2	لم يمت أحد في هذه اللعبة!
+Menu_Score_Record	أفضل وقت!
+Menu_Score_Replay	العب مجددًا
+Menu_Score_Runtime	الوقت:
+Menu_Score_Score	النتيجة
+Menu_Score_Skip	خروج
+Menu_Score_Token	العملات المكتشفة:
+Menu_ScoreMinigame_Basket	كرة السلة!
+Menu_ScoreMinigame_Basket_HowTo	سجّل أكبر عدد من السلال قبل انتهاء الجولة!
+Menu_ScoreMinigame_BonusStage_1	مرحلة إضافية 1
+Menu_ScoreMinigame_BonusStage_2	مرحلة إضافية 2
+Menu_ScoreMinigame_BonusStage_3	مرحلة إضافية 3
+Menu_ScoreMinigame_BonusStage_4	مرحلة إضافية 4
+Menu_ScoreMinigame_Finished	انتهى!
+Menu_ScoreMinigame_FitInShape	ضيّق!
+Menu_ScoreMinigame_FitInShape_HowTo	تأكد أنك داخل المنطقة البيضاء قبل انتهاء الوقت! لا شيء يخرج منها!
+Menu_ScoreMinigame_JustDance	لنرقص!
+Menu_ScoreMinigame_JustDance_HowTo	حاول تقليد حركات النجم وإيقاعه!
+Menu_ScoreMinigame_Matched	مطابقة:
+Menu_ScoreMinigame_Missed	فائتة:
+Menu_ScoreMinigame_NoReward	لا مكافأة!
+Menu_ScoreMinigame_Points	النقاط:
+Menu_ScoreMinigame_Reward	المكافأة:
+Menu_Selection_Arms	الأذرع
+Menu_Selection_Assistance	وضع المبتدئ
+Menu_Selection_Character	الزيّ
+Menu_Selection_Color	لون البشرة
+Menu_Selection_Confirm	تأكيد
+Menu_Selection_FacialFeatures	الوجه
+Menu_Selection_Glasses	النظارات
+Menu_Selection_Go	هيا بنا!
+Menu_Selection_Hair	الشعر
+Menu_Selection_Join	للعب
+Menu_Selection_Personality	الصوت
+Menu_Selection_Press	اضغط
+Menu_Selection_Random	عشوائي
+Menu_Selection_Ready	جاهز!!!
+Menu_Selection_Remove	إزالة
+Menu_Selection_Versus_NotEnoughTeams	يلزم فريقان على الأقل لبدء اللعبة
+Menu_Sound_MusicVolume	الموسيقى
+Menu_Sound_SFXVolume	المؤثرات الصوتية
+Menu_Sound_VoicesVolume	الصوت
+Menu_Splashscreen_CNC	بدعم من المركز الوطني للسينما والصورة المتحركة
+Menu_Title_Exit	خروج
+Menu_Title_Press	اضغط
+Menu_Title_ToStart	للبدء
+Menu_Tuto_Grab	<color=#fb5656>أمسك</color> العارضة
+Menu_Tuto_Grab_Switch	<color=#fb5656>أمسك</color> العارضة
+Menu_Tuto_HoldOn	لا تُفلت!
+Menu_Tuto_MoveArms	<color=#fb5656>حرّك</color> ذراعيك
+Menu_Tuto_MoveArms_Switch	<color=#fb5656>حرّك</color> ذراعيك
+Menu_Tuto_Skip	إنهاء الشرح
+Menu_Warning_LeavOnlineGame	هل أنت متأكد أنك تريد الخروج من جلسة اللعب الأونلاين؟
+Menu_Warning_ProgressionErase	تحذير! التأكيد سيحذف حفظك وستفقد كل تقدمك.
+Menu_Warning_Warning	تحذير!
+Menu_WorldSelection_Title	اختر مغامرة!
+Menu_Ok	موافق
+Menu_Unlockables_NewGift	هدية جديدة!
+Menu_Info_ProgressionErased	تم حذف التقدم
+Menu_Unlockables_FartXXUnlocked	{0} متاحة الآن!
+Menu_Unlockables_CharacterXXUnlocked	{0} متاح الآن!
+Menu_OpenGift	افتح هديتك!
+Menu_Unlockables_OnlyXTrophiesLeft	باقي {0} تحديات فقط قبل الحصول على هدية جديدة!
+Menu_Unlockables_CostumeXXUnlocked	حصلت على زيّ {1} لـ{0}!
+Menu_Unlockables_OnlyXOnlineXpLeft	باقي {0} مراحل فقط قبل الحصول على هدية جديدة!
+Menu_Unlockables_OnlineLevel	مستوى {0}
+Menu_Skip	تخطّي
+Menu_Warning_OnlineHostLeave	خروجك سيوقف اللعبة للجميع. هل أنت متأكد أنك تريد الخروج؟
+Menu_Warning_OnlineClientLeave	هل أنت متأكد أنك تريد مغادرة اللعبة؟
+Menu_Warning_LocalQuit	أنت على وشك إغلاق Heave Ho 2. هل أنت متأكد؟
+Menu_CharacterSelection_Toys	الأدوات
+Menu_Unlockables_ToyXXUnlocked	{0} متاحة الآن!
+Menu_CharacterSelection_NoGloves	بدون قفازات
+Menu_Options_SoundMix	مزج الصوت
+Menu_Options_SoundMix_Normal	متوازن
+Menu_Options_SoundMix_NightMode	الوضع الليلي
+Menu_Options_MonoSound	صوت أحادي
+Menu_Difficulty	الصعوبة
+Menu_Versus_Transition_Title	نتائج الفرق
+Menu_Versus_Transition_TeamRed	الأحمر
+Menu_Versus_Transition_TeamYellow	الأصفر
+Menu_Versus_Transition_TeamBlue	الأزرق
+Menu_Versus_Transition_TeamGreen	الأخضر
+Menu_CharacterSelection_TeamRed	الفريق الأحمر
+Menu_CharacterSelection_TeamYellow	الفريق الأصفر
+Menu_CharacterSelection_TeamBlue	الفريق الأزرق
+Menu_CharacterSelection_TeamGreen	الفريق الأخضر
+Menu_Options_Vibrations	الاهتزاز
+Menu_Button_FriendCode	رمز الدعوة
+Menu_Info_Disconnect_HostLeft	انقطع الاتصال. المضيف غادر اللعبة
+Menu_Info_Disconnect_ConnectionError	انقطع الاتصال بسبب خطأ في الشبكة
+Menu_Options_BindingNull	بعض الأوامر غير معيّنة، أو لم توصل يد تحكم
+Menu_Trophy_NextGift	الهدية التالية
+Menu_Main_Unlocks	هدايا جديدة!
+Menu_Options_ShowChallenges	إظهار التحديات
+Menu_CharacterSelection_Ready	جاهز!
+Menu_Online_NextGameStarts	المرحلة التالية خلال {0,2:00} ث
+Menu_Tips_Title	نصائح
+Menu_Options_Ping	تأشير
+Menu_Warning_TimeRemaining	{0} ثانية
+Menu_Warning_WeLostYou	هل أضعناك؟
+Menu_Trophies_AdventureTitleDivers	صور
+Menu_Worldconnect_Wait	خذ راحتك...
+Menu_Worldconnect_WaitDescription	رفاقك في الطريق!
+Online_MustBePlaying	قطع الاتصال التلقائي خلال:
+Online_MustBePlaying_Disco	تم قطع اتصالك لعدم المشاركة.
+Online_UnlockedNewFart	{0} فتح ضرطة جديدة!
+Online_UnlockedNewCharacter	{0} فتح شخصية جديدة!
+Online_UnlockedNewToy	{0} فتح أداة جديدة!
+Online_PleaseWait	رفاقك في الطريق!
+Online_Notification_Title	معلومة
+Online_Notification_Friend_Client_Connected	{0} انضم إلى اللعبة
+Online_Notification_Friend_Client_Disconnected	{0} غادر اللعبة
+Online_Notification_Random_Client_Connected	اللاعب {0} انضم إلى اللعبة
+Online_Notification_Random_Client_Disconnected	اللاعب {0} غادر اللعبة
+Online_Notification_NumberOfPlayers	متصل: {0}
+Online_Connect	جارٍ الاتصال. يرجى الانتظار.
+Online_ConnectError	فشل الاتصال.
+Online_CreateGame	جارٍ إنشاء اللعبة. يرجى الانتظار.
+Online_CreateLobbyError	حدث خطأ. تعذّر إنشاء الردهة.
+Online_CreateRoomError	حدث خطأ أثناء إنشاء الغرفة. حاول مرة أخرى.
+Online_JoinGame	جارٍ الاتصال باللعبة. يرجى الانتظار.
+Online_JoinLobbyError	تعذّر الانضمام إلى الردهة. تحقق من اتصالك أو حاول لاحقًا.
+Online_JoinRoomError	تعذّر الاتصال بالغرفة. قد تكون ممتلئة أو غير متاحة.
+World_Cook	طلبات الطبّاخ
+World_Escape	ألغاز القصر
+World_Lab	مختبر التحوّل
+World_Medieval	رحلات القرون الوسطى
+World_Mountain	تحليق عالٍ
+World_Ninja	عرض الشلّال
+World_OnlineRun	سباق أونلاين
+World_Pirates	الغرقى
+World_Space	فرقة الفضاء
+World_Tuto	مقدمة
+World_Versus	مواجهة
+Splashscreen_Controller	العب بيد التحكم لتجربة أكثر راحة!
+Splashscreen_Purchase	احصل على اللعبة الكاملة من <color=#242424>HeaveHoGame.com</color>
+Credits_ArtisticDesigner	التصميم الفني
+Credits_Captions	التسجيل
+Credits_CNC	بدعم من صندوق FAJV التابع للمركز الوطني للسينما والصورة المتحركة
+Credits_Direction	الإخراج
+Credits_Fonts	الخطوط
+Credits_GameDesigner	تصميم اللعبة
+Credits_Playtester	مختبرو اللعب
+Credits_PR_Loca	العلاقات العامة والترجمة
+Credits_Programer	البرمجة
+Credits_Publishing	النشر
+Credits_QA	ضمان الجودة والاختبار الوظيفي
+Credits_SDComposer	تصميم الصوت والتأليف
+Credits_SpecialThanks	شكر خاص
+Credits_SwitchPorting	النقل
+Credits_Trailer	العرض الدعائي
+Credits_Voices	أصوات الشخصيات
+Credits_GameDesign	تصميم اللعبة
+Credits_Art	الفن
+Credits_Code	البرمجة
+Credits_Sound	الصوت
+Credits_Title_Coherence	اللعب الجماعي الأونلاين من تطوير
+Credits_Title_22nd	النقل إلى المنصات بواسطة
+Credits_ImplementedBy	التنفيذ بواسطة
+Credits_TechnicalDirector	الإدارة التقنية
+Credits_Programming	البرمجة
+Credits_AdditionalSupport	دعم إضافي
+Credits_Production	الإنتاج
+Credits_OtherVoices	أصوات الشخصيات الأخرى من Le Cartel
+Credits_Collaborations	المتعاونون
+Credits_FMOD	محرك الصوت مدعوم بـ FMOD Studio. © Firelight Technologies Pty Ltd.
+Credits_Website	الموقع
+InGame_BackToMainMenu	العودة للقائمة الرئيسية
+InGame_NewRecord	رقم قياسي جديد!
+InGame_Skip	تخطّي
+Language_English	العربية
+InGame_ExitGame	الخروج من اللعبة
+Menu_Options_PairSwitchControllers	ربط أيادي التحكم
+Menu_Demo_ButtonBanner	متاح في النسخة الكاملة
+Menu_Demo_TitlescreenBanner	نسخة تجريبية
+Demo_Recap_Thanks	شكرًا للعب!
+Demo_Recap_Coming	متاحة هذا الصيف
+Demo_Recap_Countdown	العودة للقائمة خلال {0,2:00} ث
+World_Demo	جولة تجريبية
+Menu_Transition_DemoWorlds	<color=#fb5656>النسخة الكاملة</color> تتيح لك مغامرات جديدة مليئة بالمفاجآت، كلها قابلة للعب أونلاين ومحليًا!
+Menu_Transition_DemoVersus	تحب المنافسة؟ خبر سار، النسخة الكاملة فيها طور المواجهة! تنافس لتفوز بالكأس، وحدك أو مع فريقك!
+Menu_Transition_DemoChallenges	تحديات لا تُحصى بانتظارك في النسخة الكاملة! أنجزها لتفتح شخصيات وضرطات جديدة وأكثر!
+Menu_Pause_Challenges_Title	التحديات
+Menu_Pause_Challenges_Done	منجز
+Menu_Notification_Joinonthefly_Join	هل أنت متأكد أنك تريد الانضمام إلى اللعبة؟
+Menu_Notification_Joinonthefly_Full	لم تتمكن من الانضمام، اللعبة ممتلئة.
+Menu_Wishlist	قائمة الرغبات
+Menu_CameraPlay	CameraPlay
+Menu_CameraPlay_Yes	CameraPlay تشغيل
+Menu_CameraPlay_No	CameraPlay إيقاف
+Menu_Edit	تعديل
+Menu_Gameshare_Gameshare	GameShare
+Menu_Gameshare_Local	لعب محلي
+Menu_Gameshare_Online	GameChat
+Menu_Gameshare_Quit	إيقاف GameShare
+Menu_Worldconnect_WaitForPlayers	بانتظار اللاعبين…
+Menu_Options_Vibrations_switch	الاهتزاز
+Credits_localization	الترجمة
+Character_NPC	شخصية ثانوية
+Tuto_Coop_Input_GrabSwitch	<color=#fb5656>أمسك</color>
+Tuto_Coop_Input_ArmsSwitch	<color=#fb5656>حرّك ذراعيك</color>
+Menu_Go	انطلق!
+Menu_Pause_BackToMenu	هل أنت متأكد أنك تريد العودة للقائمة؟
+Menu_Pause_Restart	هل أنت متأكد أنك تريد إعادة المرحلة؟
+Online_JoinLobbyNotFoundError	هذه الردهة غير موجودة أو ممتلئة
+Menu_Button_OnlinePublic_Locked	غير متاح في GameShare
+Credits_PRAgencies	وكالات العلاقات العامة
+Menu_Lobby_Host	المضيف
+Menu_Lobby_Tips	لأفضل تجربة، يجب أن يكون لدى المضيف أفضل اتصال.
